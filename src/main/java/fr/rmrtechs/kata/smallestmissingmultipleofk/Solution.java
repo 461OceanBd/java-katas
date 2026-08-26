@@ -15,7 +15,7 @@ public class Solution {
         }
     }
 
-    public int missingMultiple2(int[] nums, int k) {
+    public int missingMultiple2(int[] nums, int k) { // plus performant O(n) vs O(n log n)
         Set<Integer> numbers = new HashSet<>();
 
         for (int n : nums) {
