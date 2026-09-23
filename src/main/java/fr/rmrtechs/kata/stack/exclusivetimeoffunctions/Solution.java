@@ -1,4 +1,4 @@
-package fr.rmrtechs.kata.exclusivetimeoffunctions;
+package fr.rmrtechs.kata.stack.exclusivetimeoffunctions;
 
 import java.util.ArrayDeque;
 import java.util.Deque;

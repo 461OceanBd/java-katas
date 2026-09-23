@@ -1,4 +1,4 @@
-package fr.rmrtechs.kata.buildarraystackoperations;
+package fr.rmrtechs.kata.stack.buildarraystackoperations;
 
 import java.util.ArrayList;
 import java.util.List;

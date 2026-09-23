@@ -1,4 +1,4 @@
-package fr.rmrtechs.kata.finddisappearednumbers;
+package fr.rmrtechs.kata.array.finddisappearednumbers;
 
 import java.util.ArrayList;
 import java.util.List;

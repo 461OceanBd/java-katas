@@ -1,4 +1,4 @@
-package fr.rmrtechs.kata.evaluatereversepolishnotation;
+package fr.rmrtechs.kata.stack.evaluatereversepolishnotation;
 
 import java.util.ArrayDeque;
 import java.util.Deque;
