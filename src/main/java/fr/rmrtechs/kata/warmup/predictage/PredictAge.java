@@ -1,4 +1,4 @@
-package fr.rmrtechs.kata.predictage;
+package fr.rmrtechs.kata.warmup.predictage;
 
 import static java.util.stream.IntStream.of;
 

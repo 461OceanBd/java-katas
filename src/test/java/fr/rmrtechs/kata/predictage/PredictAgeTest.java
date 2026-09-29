@@ -2,6 +2,7 @@ package fr.rmrtechs.kata.predictage;
 
 import static org.junit.jupiter.api.Assertions.*;
 
+import fr.rmrtechs.kata.warmup.predictage.PredictAge;
 import org.junit.jupiter.api.Test;
 
 public class PredictAgeTest {
